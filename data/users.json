@@ -1,7 +1,26 @@
 [
-    {
-        "email": "test@gmail.com",
-        "password": "test123321"
-    }
-
+  {
+    "email": "tehst2ddd4@gmail.com",
+    "password": "$2b$10$4hmXEHS42/dJSg6nPENMIOe4hKSwE4BMfJYAJz6vSKq1F5Yp4bwvq"
+  },
+  {
+    "email": "test@gmail.com",
+    "password": "$2b$10$dorvZCIXhlk1Q.XpZUNB6eqX3qLL29qW1/o8ZmWZ.63qPZHdvvUT2"
+  },
+  {
+    "email": "sarqisovirakli@gmail.com",
+    "password": "$2b$10$A.dVAHjKiyDQfvcX4LiXn.2Zre4GTj.PB/7J0lX62elAbuh3yutJq"
+  },
+  {
+    "email": "irakli.sarkisovi@leverx.com",
+    "password": "$2b$10$8EJWSRtlB9EXJUOJfBAwQOFovZf0DYQj5UBOyiCPxbiStPK25Cwla"
+  },
+  {
+    "email": "ggg@fff",
+    "password": "$2b$10$pNrFRqWIdMJ9YnBnuYtrwO6AeF/H/h5x02Xv4Iw8u.J.HENZ6o7Wi"
+  },
+  {
+    "email": "test2@gmail.com",
+    "password": "$2b$10$MWIdwqzAI1/QKie5PY2Td./y.Vc5SKFvB3yAmo5nA51nVVoxV3MvO"
+  }
 ]
