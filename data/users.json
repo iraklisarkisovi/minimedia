@@ -22,5 +22,13 @@
   {
     "email": "test2@gmail.com",
     "password": "$2b$10$MWIdwqzAI1/QKie5PY2Td./y.Vc5SKFvB3yAmo5nA51nVVoxV3MvO"
+  },
+  {
+    "email": "test3@gmail.com",
+    "password": "$2b$10$YOVJdStXKEIkNYn/U9Oih.stGQvH5MV7JuOrWASGek3pIL3mmYQVe"
+  },
+  {
+    "email": "test4@gmail.com",
+    "password": "$2b$10$nneqy1oon1v/VCagF6q3A.o1e9JLh6ATLVQeuuxU7gBe6P8y9dDuS"
   }
 ]
